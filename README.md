@@ -4,18 +4,11 @@
 </div>
 
 - I'm 23 years old
-- 🏫 I'm currently studing in University of Brasilia - FGA, Brasilia, Brazil
+- 🏫 I'm currently studing in University of Brasilia - FCTE, Brasilia, Brazil
 - 🌱 I’m currently learning Kotlin and Mobile Development
 - 👯 I’m looking to collaborate on mobile application development
 - 💬 Ask me about ... Anything
 - 📫 How to reach me: viniciusoliveirasp22@gmail.com
-
-<a href="https://github.com/ViniciussdeOliveira">
- <img align="center" src="https://github-readme-stats.vercel.app/api?username=ViniciussdeOliveira&show_icons=true&theme=dracula&line_height=30" alt="Ankit's github stats"/>
-</a>
-<!-- <a href="https://github.com/ViniciussdeOliveira">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ViniciussdeOliveira&theme=dracula">
-</a> -->
 
 ## Main Skills
 <div style="display: inline_block">
