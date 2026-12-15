@@ -10,6 +10,9 @@
 
 <!-- BOTÕES DE CONTATO RÁPIDO -->
 <p align="center">
+  <a href="https://viniciussdeoliveira.github.io" target="_blank">
+    <img src="https://img.shields.io/badge/Portf%C3%B3lio_Interativo-3b82f6?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
   <a href="https://www.linkedin.com/in/vinicius-de-oliveira-df" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
@@ -136,8 +139,10 @@
 
 <!-- TEASER ANIMADO DO EASTER-EGG -->
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="80" /><br/>
-  <img src="./assets/gif-svg.svg" alt="Easter Egg Teaser" />
+  <a href="https://viniciussdeoliveira.github.io" target="_blank">
+    <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="80" /><br/>
+    <img src="./assets/gif-svg.svg" alt="Acesse meu portfólio e tente achar o easter-egg" />
+  </a>
 </p>
 
 <!-- RODAPÉ ONDULANTE ANIMADO -->
