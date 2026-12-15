@@ -137,7 +137,7 @@
 <!-- TEASER ANIMADO DO EASTER-EGG -->
 <p align="center">
   <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="80" /><br/>
-  <img src="./assets/easter-egg.svg" alt="Easter Egg Teaser" />
+  <img src="./assets/git-svg.svg" alt="Easter Egg Teaser" />
 </p>
 
 <!-- RODAPÉ ONDULANTE ANIMADO -->
