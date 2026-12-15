@@ -131,13 +131,13 @@
 </p>
 
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=ViniciussdeOliveira&theme=tokyo-night&hide_border=true&area=true" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ViniciussdeOliveira&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" />
 </p>
 
 <!-- TEASER ANIMADO DO EASTER-EGG -->
 <p align="center">
   <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="80" /><br/>
-  <img src="./assets/git-svg.svg" alt="Easter Egg Teaser" />
+  <img src="./assets/gif-svg.svg" alt="Easter Egg Teaser" />
 </p>
 
 <!-- RODAPÉ ONDULANTE ANIMADO -->
