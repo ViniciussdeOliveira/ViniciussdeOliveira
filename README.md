@@ -30,10 +30,10 @@
 
 ### ⚡ Resumo Rápido
 
-- 📱 **Mobile Lead @ ProEpi:** Desenvolvimento do app **Guardiões da Saúde** (App Store & Google Play) com React Native, Expo (EAS), Node.js, Firebase, geolocalização e arquitetura *offline-first*[cite: 2].
-- 🗺️ **Full-Stack @ Sisvetor (UnB):** Monitoramento epidemiológico e inteligência territorial com Java (Spring Boot), Angular, PostgreSQL/PostGIS e Docker[cite: 2].
-- 🏛️ **Setor Público:** Internacionalização (i18n) com Ruby on Rails no portal **Brasil Participativo**[cite: 1].
-- 💼 **Disponibilidade:** Trabalho remoto, presencial e híbrido[cite: 1].
+- 📱 **Mobile Lead @ ProEpi:** Desenvolvimento do app **Guardiões da Saúde** (App Store & Google Play) com React Native, Expo (EAS), Node.js, Firebase, geolocalização e arquitetura *offline-first*.
+- 🗺️ **Full-Stack @ Sisvetor (UnB):** Monitoramento epidemiológico e inteligência territorial com Java (Spring Boot), Angular, PostgreSQL/PostGIS e Docker.
+- 🏛️ **Setor Público:** Internacionalização (i18n) com Ruby on Rails no portal **Brasil Participativo**.
+- 💼 **Disponibilidade:** Trabalho remoto, presencial e híbrido.
 
 <br clear="both"/>
 
@@ -42,9 +42,9 @@
   <summary><b>🎓 Clique para ver: Mentoria Acadêmica, Palestras & Certificações</b></summary>
   <br/>
   <ul>
-    <li><b>Monitoria e Tutoria na UnB:</b> Atuação nas disciplinas de <i>Arquitetura e Desenho de Software</i>, <i>Projeto de Algoritmos</i> e <i>Vigilância Epidemiológica Participativa</i>, orientando em estruturas de dados, Big-O, GoF Design Patterns, SOLID, Clean Architecture, TDD e UML[cite: 1, 2].</li>
-    <li><b>Palestras & Eventos:</b> Palestrante convidado no lançamento do app <i>Guardiões da Saúde</i> e convidado em eventos da ProEpi (Brasil e Cabo Verde) e encerramento de ciclo da PNVS[cite: 1].</li>
-    <li><b>Certificações:</b> OWASP Fundamentals - SAMM (2026)[cite: 4], Mobile Developer - Kotlin pela Dio.me (2026)[cite: 3, 4], Mobile Developer - React Native pela Dio.me (2025)[cite: 3, 4] e Networking Basics pela Cisco (2025)[cite: 3, 4].</li>
+    <li><b>Monitoria e Tutoria na UnB:</b> Atuação nas disciplinas de <i>Arquitetura e Desenho de Software</i>, <i>Projeto de Algoritmos</i> e <i>Vigilância Epidemiológica Participativa</i>, orientando em estruturas de dados, Big-O, GoF Design Patterns, SOLID, Clean Architecture, TDD e UML.</li>
+    <li><b>Palestras & Eventos:</b> Palestrante convidado no lançamento do app <i>Guardiões da Saúde</i> e convidado em eventos da ProEpi (Brasil e Cabo Verde) e encerramento de ciclo da PNVS.</li>
+    <li><b>Certificações:</b> OWASP Fundamentals - SAMM (2026), Mobile Developer - Kotlin pela Dio.me (2026), Mobile Developer - React Native pela Dio.me (2025) e Networking Basics pela Cisco (2025).</li>
   </ul>
 </details>
 
@@ -80,19 +80,19 @@
     <td width="50%" valign="top">
       <h4 align="center">🏥 <a href="https://github.com/ProEpi-Dev/guardioes-app-expo">Guardiões da Saúde</a></h4>
       <p align="center">
-        Aplicativo público de vigilância epidemiológica participativa publicado na App Store e Google Play[cite: 2, 3]. Opera com arquitetura <b>offline-first</b>, sincronização assíncrona, notificações push e georreferenciamento em tempo real[cite: 2].
+        Aplicativo público de vigilância epidemiológica participativa publicado na App Store e Google Play. Opera com arquitetura <b>offline-first</b>, sincronização assíncrona, notificações push e georreferenciamento em tempo real.
       </p>
       <p align="center">
-        <code>React Native</code> <code>Expo EAS</code> <code>Node.js</code> <code>Firebase</code>[cite: 2]
+        <code>React Native</code> <code>Expo EAS</code> <code>Node.js</code> <code>Firebase</code>
       </p>
     </td>
     <td width="50%" valign="top">
       <h4 align="center">🦟 <a href="https://sisvetor.sds.unb.br">Sisvetor (Projeto Arbocontrol)</a></h4>
       <p align="center">
-        Módulo Gestor e App de Campo para controle do <i>Aedes aegypti</i> (dengue, zika e chikungunya)[cite: 3]. Mapeamento de territórios e imóveis com coordenadas e polígonos geoespaciais[cite: 2, 3].
+        Módulo Gestor e App de Campo para controle do <i>Aedes aegypti</i> (dengue, zika e chikungunya). Mapeamento de territórios e imóveis com coordenadas e polígonos geoespaciais.
       </p>
       <p align="center">
-        <code>Java</code> <code>Spring Boot</code> <code>Angular</code> <code>PostGIS</code> <code>Docker</code>[cite: 2]
+        <code>Java</code> <code>Spring Boot</code> <code>Angular</code> <code>PostGIS</code> <code>Docker</code>
       </p>
     </td>
   </tr>
@@ -100,19 +100,19 @@
     <td width="50%" valign="top">
       <h4 align="center">🤖 <a href="https://unb-sistemas-de-machine-learning.github.io/Grupo2-ChiquinhoAI/#">ChiquinhoAI</a></h4>
       <p align="center">
-        Assistente virtual inteligente criado na UnB para descomplicar o acesso de estudantes e servidores a regulamentos e documentos oficiais dispersos[cite: 3].
+        Assistente virtual inteligente criado na UnB para descomplicar o acesso de estudantes e servidores a regulamentos e documentos oficiais dispersos.
       </p>
       <p align="center">
-        <code>Machine Learning</code> <code>IA Assistiva</code> <code>Web</code>[cite: 3]
+        <code>Machine Learning</code> <code>IA Assistiva</code> <code>Web</code>
       </p>
     </td>
     <td width="50%" valign="top">
       <h4 align="center">📦 <a href="https://pypi.org/project/pyGitInfo">pyGitInfo (Pacote PyPI)</a></h4>
       <p align="center">
-        Biblioteca oficial publicada no PyPI que automatiza relatórios de participação em repositórios Git, contabilizando commits e issues por desenvolvedor[cite: 3].
+        Biblioteca oficial publicada no PyPI que automatiza relatórios de participação em repositórios Git, contabilizando commits e issues por desenvolvedor.
       </p>
       <p align="center">
-        <code>Python</code> <code>PyPI</code> <code>Git Analytics</code>[cite: 3]
+        <code>Python</code> <code>PyPI</code> <code>Git Analytics</code>
       </p>
     </td>
   </tr>
